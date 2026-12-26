@@ -1,5 +1,5 @@
 import { FIGHTER_STATE } from '../../constants/fighters.js';
-import { STAGE_FLOOR } from '../../constants/stage.js'
+import { STAGE_FLOOR } from '../../constants/stage.js';
 import * as control from '../../InputHandler.js';
 
 export class Fighter {
@@ -231,7 +231,7 @@ export class Fighter {
         // check if the game time value is greater than our local animationTimer value + 80ms delay
         // check if at least 80 ms have passed since the animation frame was changed
         if(time.previous > this.animationTimer + frameDelay) {
-            this.animationTimer = time.previous;    // update aminationTimer, preparing for the next animation frame
+            this.animationTimer = time.previous;    // update animationTimer, preparing for the next animation frame
 
             if(frameDelay > 0) this.animationFrame++;  // increment animationFrame index -> go to next animation frame
             if(this.animationFrame >= animation.length) this.animationFrame = 0;    // reset animationFrame index --> results in loop

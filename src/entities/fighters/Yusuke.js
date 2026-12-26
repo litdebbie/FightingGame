@@ -11,7 +11,7 @@ export class Yusuke extends Fighter {
         this.frames = new Map([
             // IDLE
             ['idle-1', [[2, 4, 58, 83], [24, 80]]],     // [1,1]
-            ['idle-2', [[62, 6, 59, 81], [24, 76]]],    // [1,2]
+            ['idle-2', [[62, 6, 59, 81], [24, 77]]],    // [1,2]
             ['idle-3', [[123, 3, 55, 84], [24, 79]]],   // [1,3]
 
             // move FORWARDS

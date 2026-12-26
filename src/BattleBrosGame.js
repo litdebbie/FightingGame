@@ -5,6 +5,7 @@ import { FpsCounter } from './entities/FpsCounter.js';
 import { STAGE_FLOOR } from './constants/stage.js';
 import { FIGHTER_DIRECTION } from './constants/fighters.js';
 import { registerKeyboardEvents } from './InputHandler.js';
+import { Shadow } from './entities/fighters/Shadow.js';
 
 export class BattleBrosGame {
     constructor() {
@@ -18,6 +19,7 @@ export class BattleBrosGame {
         // declare all game entities (Fighter object(s) and Stage object)
         this.entities = [
             new Stage(),
+            ...this.fighters.map(fighter => new Shadow(fighter)),
             ...this.fighters,
             new FpsCounter(),
         ];
